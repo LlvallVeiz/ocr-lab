@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ocr-lab"
+version = "0.1.0"
+description = "OCR lab built from scratch: 5x7 bitmap font, degradations, Otsu/morphology/deskew preprocessing, connected-component segmentation, template matching and k-NN, CER/WER evaluation."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = ["numpy"]
+
+[project.optional-dependencies]
+plot = ["matplotlib"]
+
+[project.scripts]
+ocr-lab = "ocr_lab.cli:main"
+
+[tool.setuptools]
+packages = ["ocr_lab"]
